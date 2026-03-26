@@ -1,0 +1,22 @@
+<div class="home-container">
+  <div class="container-center">
+    <div class="predictor-card">
+      <h2>Attendance Predictor</h2>
+
+      <input type="number" [(ngModel)]="total" placeholder="Total Classes">
+      <input type="number" [(ngModel)]="attended" placeholder="Attended Classes">
+      <input type="number" [(ngModel)]="na" placeholder="No Attendance Slots (optional)">
+
+      <select [(ngModel)]="targetPercent">
+        <option [value]="75">Target 75%</option>
+        <option [value]="80">Target 80%</option>
+        <option [value]="85">Target 85%</option>
+        <option [value]="90">Target 90%</option>
+      </select>
+
+      <button (click)="calculate()">Calculate</button>
+
+      <div class="result" [innerHTML]="result"></div>
+    </div>
+  </div>
+</div>

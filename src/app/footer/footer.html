@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compact Footer</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Compact Footer styling */
+    .footer {
+      background-color: #333;
+      color: #fff;
+      padding: 1rem; /* reduced padding */
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      font-size: 0.9rem; /* smaller text */
+    }
+
+    .footer-column {
+      flex: 1 1 180px;
+      margin: 0.5rem;
+    }
+
+    .footer-column h3 {
+      margin-bottom: 0.5rem;
+      font-size: 1rem; /* smaller heading */
+      border-bottom: 1px solid #ff9800;
+      display: inline-block;
+      padding-bottom: 0.2rem;
+    }
+
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-column ul li {
+      margin: 0.3rem 0;
+    }
+
+    .footer-column ul li a {
+      color: #fff;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .footer-column ul li a:hover {
+      color: #ff9800;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 0.5rem; /* tighter spacing */
+      margin-top: 0.5rem;
+    }
+
+    .social-icons a {
+      color: #fff;
+      font-size: 1rem; /* smaller icons */
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .social-icons a:hover {
+      color: #ff9800;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding: 0.5rem;
+      background-color: #ebe1e1;
+      font-size: 0.8rem; /* smaller bottom text */
+    }
+
+    @media (max-width: 768px) {
+      .footer {
+        flex-direction: column;
+        align-items: center;
+      }
+      .footer-column {
+        margin: 0.5rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Compact Footer -->
+  <footer>
+    <div class="footer">
+      <div class="footer-column">
+        <h3>About Us</h3>
+        <p>We provide modern web solutions to help your business grow online.</p>
+      </div>
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Contact</h3>
+        <p>Email: amarnathsurendra275@gmail.com</p>
+        <p>Phone: +91 6281541187</p>
+        <div class="social-icons">
+          <a href="#">🌐</a>
+          <a href="#">📘</a>
+          <a href="#">🐦</a>
+          <a href="#">📸</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 MyWebsite. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>

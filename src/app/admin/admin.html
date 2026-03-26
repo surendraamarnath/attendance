@@ -1,0 +1,26 @@
+<div class="admin-container">
+  <div class="container">
+    <h3 class="text-center mb-4">Registered Users</h3>
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover">
+        <thead class="table-primary">
+          <tr>
+            <th>#</th>
+            <th>Email</th>
+            <th>Password</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let user of users; let i = index">
+            <td>{{ i + 1 }}</td>
+            <td>{{ user.email }}</td>
+            <td>{{ user.password }}</td>
+          </tr>
+          <tr *ngIf="users.length === 0">
+            <td colspan="3" class="text-center">No users registered yet.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
